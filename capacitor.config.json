@@ -1,0 +1,8 @@
+{
+  "appId": "com.mergifystudios.rentlog",
+  "appName": "Rent Log",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
