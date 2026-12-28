@@ -105,7 +105,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
 <header id="appbar">
   <div class="mark" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 108 108"><path d="M54,14 L98,50 L88,50 L88,94 L64,94 L64,66 L44,66 L44,94 L20,94 L20,50 L10,50 Z" fill="#fff"/><circle cx="54" cy="82" r="4" fill="#E8B44A"/></svg></div>
   <div><div class="t">Rent Log</div><div class="s">Landlord tracker, kept by hand</div></div>
-  <button id="prochip" data-act="go-more">PRO &middot; $0.99</button>
+  <button id="prochip" data-act="go-more">FULL EDITION</button>
 </header>
 <main>
   <section class="view" id="v-home">
@@ -129,11 +129,11 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
       <p>It stays on this phone. No tenant portal, no bank connect, no account. You write the numbers down; the app adds them up exactly, to the cent.</p>
     </div>
     <div class="strip"><strong>A log, not a platform.</strong> Rent Log does not collect rent, message tenants, screen anyone, or give tax or legal advice. It keeps the record you type in — due vs received, paid, partial or late — and prints it back as a clean rent roll.</div>
-    <div class="grid2">
-      <div class="card" style="margin-bottom:0"><h3>Free</h3><div class="pill" style="margin:8px 0">FREE</div>
-        <p class="small" style="margin:6px 0">&#10003; 1 property, 24 ledger entries<br>&#10003; Due vs received, paid / partial / late<br>&#10003; Expense entries per property<br>&#10003; Expected vs collected totals</p></div>
-      <div class="card" style="margin-bottom:0"><h3>Pro</h3><div class="pill" style="margin:8px 0; background:var(--accent); color:var(--accent-ink)">$0.99 &middot; ONE TIME</div>
-        <p class="small" style="margin:6px 0">&#10003; Unlimited properties &amp; entries<br>&#10003; Printable PDF rent roll<br>&#10003; CSV export, backup &amp; restore</p></div>
+    <div class="card">
+      <h3>Everything is included</h3>
+      <div class="pill" style="margin:8px 0; background:var(--accent); color:var(--accent-ink)">FULL EDITION</div>
+      <p class="small" style="margin:6px 0">&#10003; Unlimited properties &amp; entries<br>&#10003; Due vs received, paid / partial / late<br>&#10003; Expense entries per property<br>&#10003; Expected vs collected totals<br>&#10003; Printable PDF rent roll<br>&#10003; CSV export, backup &amp; restore</p>
+      <p class="small muted" style="margin:6px 0">No in-app purchases, nothing held back.</p>
     </div>
     <div class="card"><h3>How to use Rent Log</h3>
       <ol class="howto">
@@ -142,7 +142,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
         <li>The entry marks itself paid, partial, or late from the numbers and the due day — no guessing.</li>
         <li>Log expenses in the Ledger too — repairs, taxes, utilities — against the property they belong to.</li>
         <li>Check Totals any time: expected vs collected per property and across everything, minus expenses.</li>
-        <li>With Pro, print the PDF rent roll for your records, or export CSV for your own spreadsheet.</li>
+        <li>Print the PDF rent roll for your records, or export CSV for your own spreadsheet.</li>
       </ol>
     </div>
     <div class="card"><h3>More tools from Mergify Studios</h3><div id="xp-home"></div></div>
@@ -154,7 +154,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
     <div id="proplist"></div>
     <div class="card" id="propempty">
       <h3>No properties yet</h3>
-      <p class="small muted">Add the first place you rent out — its name or address, the unit, who rents it, and the monthly rent. Free keeps 1 property; Pro is unlimited.</p>
+      <p class="small muted">Add the first place you rent out — its name or address, the unit, who rents it, and the monthly rent. Everything is included — unlimited properties and entries.</p>
       <button class="btn block" data-act="prop-add">Add your first property</button>
     </div>
     <button class="btn block" data-act="prop-add" id="propaddbtn" style="margin-top:14px">Add a property</button>
@@ -186,14 +186,12 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
   </section>
 
   <section class="view" id="v-more">
-    <div class="card"><h3 id="prohead">Rent Log Pro</h3>
-      <p class="small" id="prodesc">One payment of $0.99. No subscription, no account, nothing recurring.</p>
+    <div class="card"><h3 id="prohead">Rent Log — Full Edition</h3>
+      <p class="small" id="prodesc">Everything is included. No in-app purchases, nothing held back.</p>
       <div id="profeatures" class="small" style="margin:8px 0">&#10003; Unlimited properties — no 1-property cap<br>&#10003; Unlimited ledger entries — no 24-entry cap<br>&#10003; Printable PDF rent roll report<br>&#10003; CSV exports (rent + expenses)<br>&#10003; Backup &amp; restore in a plain file you own</div>
-      <button class="btn block" id="buybtn" data-act="buy">Unlock Pro &middot; $0.99</button>
-      <button class="btn ghost block" id="restorebtn" data-act="restore-purchase" style="margin-top:8px">Restore purchase</button>
-      <p class="tiny muted" id="billingnote" style="margin-top:10px"></p>
+      
     </div>
-    <div class="card"><h3>Export &amp; backup <span class="pill" style="margin-left:6px">PRO</span></h3>
+    <div class="card"><h3>Export &amp; backup</h3>
       <p class="small muted">Files are handed to the iPhone share sheet — save or send them wherever you choose.</p>
       <button class="btn block" data-act="export-pdf">PDF rent roll report</button>
       <button class="btn ghost block" data-act="export-csv" style="margin-top:8px">CSV of rent entries</button>
@@ -204,7 +202,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
     </div>
     <div class="card"><h3>Settings</h3>
       <div class="kv"><span>Appearance</span><button class="btn ghost" style="min-height:40px; padding:6px 14px" data-act="theme" id="themebtn">Dark</button></div>
-      <div class="kv"><span>Pro status</span><span id="prostatus">Free</span></div>
+      <div class="kv"><span>Edition</span><span id="prostatus">Full edition</span></div>
       <div class="kv"><span>Properties stored</span><span class="num" id="more-props">0</span></div>
       <div class="kv"><span>Rent entries stored</span><span class="num" id="more-entries">0</span></div>
       <div class="kv"><span>Expenses stored</span><span class="num" id="more-expenses">0</span></div>
@@ -276,7 +274,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
   <section class="view" id="v-privacy">
     <div class="backbar"><button class="backbtn" data-act="back"><span class="chev">&#8249;</span> More</button></div>
     <div class="card"><h3>What Rent Log stores</h3>
-      <p class="small">Only what you type in, stored only on this phone: your properties (name or address, unit, tenant name, monthly rent, due day, notes), your rent entries (month, due, received, date received, notes), your expenses (date, category, amount, notes), your display preference, and your Pro state.</p>
+      <p class="small">Only what you type in, stored only on this phone: your properties (name or address, unit, tenant name, monthly rent, due day, notes), your rent entries (month, due, received, date received, notes), your expenses (date, category, amount, notes), your display preference.</p>
       <p class="small"><strong>Nothing is collected.</strong> The app has no internet permission and contains no analytics, no advertising, no crash reporting and no third-party tracking. There is no account and no sign-up, and we operate no server for this app. Tenant names exist only in the log you keep on your own phone — they are never transmitted anywhere.</p>
       <p class="small">CSV files, PDF rent rolls and backups are created only when you tap them, handed to the share sheet, and go only where you send them. &ldquo;Erase everything&rdquo; deletes all local data immediately; uninstalling the app removes everything.</p>
       <p class="small">Full policy: mergifystudios.com/rentlog/privacy.html</p>
@@ -312,7 +310,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
    Entry:    {id, propertyId, month 'YYYY-MM', dueCents, receivedCents,
               receivedDate 'YYYY-MM-DD'|'', note}
    Expense:  {id, propertyId, date 'YYYY-MM-DD', category, amountCents, note}
-   Pro: localStorage 'rentlog_pro' === '1' + '_src' ('purchase'). */
+   Edition: FULL EDITION (2026-12-28) — $1.99 paid-upfront; everything is included, isPro pinned true, no purchase/restore flow ships on iOS. */
 var LS='rentlog_v1', LSP='rentlog_pro', LSPS='rentlog_pro_src';
 var FREE_PROPERTIES=1, FREE_ENTRIES=24, MAXCENTS=100000000;
 var CATS=['Maintenance','Repairs','Taxes','Insurance','Utilities','Management','Other'];
@@ -374,13 +372,13 @@ function load(){try{var s=JSON.parse(localStorage.getItem(LS));
     theme:(s.theme==='light'?'light':'dark')}}}catch(e){}
   return blankState()}
 function save(){try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}}
-function isPro(){try{return localStorage.getItem(LSP)==='1'}catch(e){return false}}
+function isPro(){return true}
 function proSrc(){try{return localStorage.getItem(LSPS)||''}catch(e){return ''}}
 function setPro(v,src){try{localStorage.setItem(LSP,v?'1':'0');if(v&&src)localStorage.setItem(LSPS,src)}catch(e){}}
 function propById(id){return S.properties.filter(function(p){return p.id===id})[0]||null}
 function entryCount(){return S.entries.length+S.expenses.length}
-function canAddProperty(){return isPro()||S.properties.length<FREE_PROPERTIES}
-function canAddEntry(){return isPro()||entryCount()<FREE_ENTRIES}
+function canAddProperty(){return true}
+function canAddEntry(){return true}
 
 /* ---------------- dates + status ---------------- */
 function todayStr(){var d=new Date();return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())}
@@ -410,7 +408,7 @@ function totalsFor(pid){
 /* ---------------- billing (native pushes state) ---------------- */
 window.__billing=null;
 window.__setInsets=function(t,b){try{var r=document.documentElement.style;r.setProperty('--sat',(t|0)+'px');r.setProperty('--sab',(b|0)+'px')}catch(e){}};
-window.__onBilling=function(json){try{window.__billing=JSON.parse(json);if(window.__billing.owned)setPro(true,'purchase');renderMore()}catch(e){}};
+window.__onBilling=function(){};
 window.__onNativeResume=function(){render()};
 
 /* ---------------- sibling tools + review gate (CROSS-SIBLING-STANDARD) ---------------- */
@@ -498,7 +496,7 @@ function askConfirm(title,body,yesLabel,cb){$('cf-title').textContent=title;$('c
 /* ---------------- render ---------------- */
 function render(){renderHome();renderProperties();renderLedger();renderTotals();renderMore();
   $('fab').classList.toggle('on',(curView==='home'||curView==='properties'||curView==='ledger')&&!subView);
-  var chip=$('prochip'); if(isPro()){chip.textContent='PRO · OWNED';chip.classList.add('owned')}else{chip.textContent='PRO · $0.99';chip.classList.remove('owned')}
+  var chip=$('prochip'); chip.textContent='FULL EDITION';chip.classList.add('owned')
   document.documentElement.dataset.theme=S.theme||'dark';
 }
 function renderHome(){
@@ -509,7 +507,7 @@ function renderHome(){
     : 'Add a property and log the first month\u2019s rent';
   $('stat-expected').textContent=fmtMoneyShort(t.expected);
   $('stat-outstanding').textContent=fmtMoneyShort(t.outstanding);
-  $('stat-props').textContent=isPro()?String(S.properties.length):(S.properties.length+'/'+FREE_PROPERTIES);
+  $('stat-props').textContent=String(S.properties.length);
   $('xp-home').innerHTML=xpRowsHtml();
 }
 function renderProperties(){
@@ -517,11 +515,7 @@ function renderProperties(){
   $('propempty').style.display=list.length?'none':'';
   $('propaddbtn').style.display=list.length?'':'none';
   var cs=$('propcapstrip');
-  if(isPro()){cs.style.display='none'}
-  else{cs.style.display='';
-    cs.innerHTML=(list.length>=FREE_PROPERTIES)
-      ? '<strong>Free plan full — '+list.length+' of '+FREE_PROPERTIES+' properties.</strong> Pro keeps unlimited properties. <button class="btn" style="min-height:40px; padding:6px 14px; margin-left:8px" data-act="go-more">See Pro</button>'
-      : 'Free plan: <strong>'+list.length+' of '+FREE_PROPERTIES+'</strong> properties kept on this phone.'}
+  cs.style.display='none';
   var html='';
   list.forEach(function(p){
     var t=totalsFor(p.id);
@@ -535,11 +529,7 @@ function renderProperties(){
 }
 function renderLedger(){
   var cs=$('capstrip');
-  if(isPro()){cs.style.display='none'}
-  else{cs.style.display='';
-    cs.innerHTML=(entryCount()>=FREE_ENTRIES)
-      ? '<strong>Free plan full — '+entryCount()+' of '+FREE_ENTRIES+' entries.</strong> Pro keeps unlimited entries. <button class="btn" style="min-height:40px; padding:6px 14px; margin-left:8px" data-act="go-more">See Pro</button>'
-      : 'Free plan: <strong>'+entryCount()+' of '+FREE_ENTRIES+'</strong> ledger entries kept on this phone.'}
+  cs.style.display='none';
   var list=S.entries.slice().sort(function(a,b){return a.month>b.month?-1:a.month<b.month?1:0});
   $('entryempty').style.display=list.length?'none':'';
   var html='', lastMonth='';
@@ -594,21 +584,10 @@ function renderMore(){
   $('more-entries').textContent=S.entries.length;
   $('more-expenses').textContent=S.expenses.length;
   $('themebtn').textContent=(S.theme==='light')?'Light':'Dark';
-  $('prostatus').textContent=isPro()?'Pro — purchased':'Free';
+  $('prostatus').textContent='Full edition — everything included';
+  $('prodesc').textContent='Everything is included — unlimited properties and entries, the PDF rent roll, CSV exports, backup and restore. No in-app purchases, nothing held back.';
   $('xp-more').innerHTML=xpRowsHtml();
-  var bn=$('buybtn');
-  if(isPro()){bn.textContent='Pro owned — thank you.';bn.disabled=true;$('restorebtn').style.display='none';$('prodesc').textContent='Pro is active on this device — unlimited properties and entries, the PDF rent roll, CSV exports, backup and restore are all yours, forever.'}
-  else{bn.disabled=false;$('restorebtn').style.display='';
-    var b=window.__billing;
-    bn.textContent=(b&&b.status==='ready'&&b.price)?('Unlock Pro · '+b.price):'Unlock Pro · $0.99'}
-  billingNote();
 }
-function billingNote(){var b=window.__billing,el=$('billingnote');if(!el)return;
-  if(isPro()){el.textContent='Pro is active on this device.';return}
-  if(!b){el.textContent='';return}
-  if(b.status==='unavailable'){el.textContent="The App Store isn't reachable on this device, so checkout is unavailable here. On your iPhone, this button checks out through the App Store."}
-  else if(b.status==='ready'){el.textContent='Checkout runs through the App Store on this device.'}
-  else{el.textContent=''}}
 </script>
 
 <script>
@@ -620,7 +599,7 @@ function parseIntField(raw,min,max){
   var n=parseInt(t,10); return (n>=min&&n<=max)?n:null;
 }
 function openPropEdit(r){
-  if(!r&&!canAddProperty()){toast('Free keeps '+FREE_PROPERTIES+' property — Pro is unlimited');go('more');return}
+  if(!r&&!canAddProperty()){toast('Add a property from Properties');go('more');return}
   if(!r&&S.properties.length&&!isPro()&&curView!=='properties'){/* same cap path */}
   curPropEdit=r?r.id:null;
   $('propedit-title').textContent=r?'Edit property':'Add a property';
@@ -667,7 +646,7 @@ function fillPropSelect(sel,selectedId){
 }
 function openEntryEdit(r){
   if(!S.properties.length){toast('Add a property first');go('properties');return}
-  if(!r&&!canAddEntry()){toast('Free keeps '+FREE_ENTRIES+' entries — Pro is unlimited');go('more');return}
+  if(!r&&!canAddEntry()){toast('Log an entry from the Ledger');go('more');return}
   curEntryEdit=r?r.id:null;
   $('entryedit-title').textContent=r?'Edit rent entry':'Log rent';
   $('entryedit-delete').style.display=r?'':'none';
@@ -726,7 +705,7 @@ function fillCatSelect(sel){
 }
 function openExpenseEdit(r){
   if(!S.properties.length){toast('Add a property first');go('properties');return}
-  if(!r&&!canAddEntry()){toast('Free keeps '+FREE_ENTRIES+' entries — Pro is unlimited');go('more');return}
+  if(!r&&!canAddEntry()){toast('Log an entry from the Ledger');go('more');return}
   curExpenseEdit=r?r.id:null;
   $('expenseedit-title').textContent=r?'Edit expense':'Log an expense';
   $('expenseedit-delete').style.display=r?'':'none';
@@ -910,13 +889,11 @@ document.addEventListener('click',function(e){
       save();window.PRBack();toast('Property deleted')})}}
   else if(act==='entryedit-delete'){if(curEntryEdit){var eid=curEntryEdit;askConfirm('Delete this rent entry?','This cannot be undone.','Delete entry',function(){S.entries=S.entries.filter(function(x){return x.id!==eid});save();window.PRBack();toast('Rent entry deleted')})}}
   else if(act==='expenseedit-delete'){if(curExpenseEdit){var xid=curExpenseEdit;askConfirm('Delete this expense?','This cannot be undone.','Delete expense',function(){S.expenses=S.expenses.filter(function(x){return x.id!==xid});save();window.PRBack();toast('Expense deleted')})}}
-  else if(act==='buy'){if(window.BillingBridge)BillingBridge.buy()}
-  else if(act==='restore-purchase'){if(window.BillingBridge)BillingBridge.restore()}
-  else if(act==='export-csv'){if(!isPro()){toast('CSV export is Pro');return} if(!S.entries.length){toast('Log a rent entry first');return} download('rentlog-rent.csv',new Blob([buildRentCsv()],{type:'text/csv'})); toast('Rent CSV ready — save it from the share sheet')}
-  else if(act==='export-exp-csv'){if(!isPro()){toast('CSV export is Pro');return} if(!S.expenses.length){toast('Log an expense first');return} download('rentlog-expenses.csv',new Blob([buildExpenseCsv()],{type:'text/csv'})); toast('Expenses CSV ready — save it from the share sheet')}
-  else if(act==='export-pdf'){if(!isPro()){toast('The PDF rent roll is Pro');return} if(!S.properties.length){toast('Add a property first');return} download('rentlog-rent-roll.pdf',new Blob([buildPdf()],{type:'application/pdf'})); toast('PDF rent roll ready — save it from the share sheet')}
-  else if(act==='backup'){if(!isPro()){toast('Backup is Pro');return} doBackup()}
-  else if(act==='restore-open'){if(!isPro()){toast('Restore is Pro');return} $('restorefile').click()}
+  else if(act==='export-csv'){if(!isPro()){toast('CSV export unavailable');return} if(!S.entries.length){toast('Log a rent entry first');return} download('rentlog-rent.csv',new Blob([buildRentCsv()],{type:'text/csv'})); toast('Rent CSV ready — save it from the share sheet')}
+  else if(act==='export-exp-csv'){if(!isPro()){toast('CSV export unavailable');return} if(!S.expenses.length){toast('Log an expense first');return} download('rentlog-expenses.csv',new Blob([buildExpenseCsv()],{type:'text/csv'})); toast('Expenses CSV ready — save it from the share sheet')}
+  else if(act==='export-pdf'){if(!isPro()){toast('PDF rent roll unavailable');return} if(!S.properties.length){toast('Add a property first');return} download('rentlog-rent-roll.pdf',new Blob([buildPdf()],{type:'application/pdf'})); toast('PDF rent roll ready — save it from the share sheet')}
+  else if(act==='backup'){if(!isPro()){toast('Backup unavailable');return} doBackup()}
+  else if(act==='restore-open'){if(!isPro()){toast('Restore unavailable');return} $('restorefile').click()}
   else if(act==='theme'){S.theme=(S.theme==='light')?'dark':'light';save();render()}
   else if(act==='privacy-open')openSub('privacy','more');
   else if(act==='erase'){askConfirm('Erase everything?','All properties, rent entries and expenses on this phone will be deleted. This cannot be undone.','Erase everything',function(){S.properties=[];S.entries=[];S.expenses=[];save();render();toast('Everything erased')})}
